@@ -1,0 +1,6 @@
+{
+  "name": "BriefReady",
+  "description": "AI-powered requirement intelligence that turns unclear client requests into verified, human-controlled, structured project briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
